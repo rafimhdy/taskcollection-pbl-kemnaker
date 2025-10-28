@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Switch</title>
+    <script>
+        const country=prompt("Please input a country: ").toLowerCase();
+        let city;
+        switch (country){
+            case "italy":
+                city = "Rome";
+                break;
+            case "england":
+            case "wales":
+            case "scotland":
+                city = "London";
+                break;
+            default:
+                city = "Not known";
+        }
+        document.write("Capital of the country: " + city);
+    </script>
+</head>
+<body>
+</body>
+</html>

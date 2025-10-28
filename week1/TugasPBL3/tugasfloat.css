@@ -1,0 +1,134 @@
+body {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.container {
+    margin: 50px auto;
+    width: 500px;
+    background-color: white;
+    border-radius: 12px; 
+    box-shadow: 8px 8px 24px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+.satu {
+    background-color: #a7c957;
+    height: 50px;
+    line-height: 50px;
+    padding: 0 15px;
+}
+
+.satu h4 {
+    color: #386641;
+    float: left;
+    margin: 0 15px;
+}
+
+.satu ul {
+    float: right;
+    margin: 0;
+    padding: 0;
+}
+
+.satu li {
+    list-style: none;
+    display: inline-block;
+    margin: 0 10px;
+}
+
+.satu a {
+    text-decoration: none;
+    color: #386641;
+}
+
+.dua {
+    background-color: #547f37;
+    width: 100%;
+    overflow: hidden;
+}
+
+.dua img {
+    margin: 15px;
+    height: 150px;
+    margin-right: 15px;
+    float: left;
+}
+
+.dua p {
+    margin: 10px;
+    color: #f2e8cf;
+}
+
+.tiga {
+    background-color: #fffe03;
+    float: left;
+    height: 125px;
+    width: 125px;
+}
+
+.tiga img {
+    height: 125px;
+    width: 125px;
+    object-fit: cover;
+}
+
+.empat {
+    background-color: #bf8e03;
+    float: left;
+    height: 125px;
+    width: 125px;
+}
+
+.empat img {
+    width: 125px;
+}
+
+.lima {
+    background-color: #f2e8cf;
+    float: left;
+    height: 125px;
+    width: 125px;
+}
+
+.lima img {
+    width: 125px;
+    height: 125px;
+    object-fit: cover;
+}
+
+.enam {
+    background-color: #547f37;
+    float: left;
+    height: 125px;
+    width: 125px;
+}
+
+.enam img {
+    width: 125px;
+    height: 125px;
+    object-fit: cover;
+}
+
+.tujuh {
+    display: table;
+    width: 100%;
+    height: 200px;
+    background-color: #f2e8cf;
+}
+
+.tujuh p {
+    color: #386641;
+    display: table-cell;
+    vertical-align: middle;
+    text-align: center;
+}
+
+
+.delapan {
+    overflow: hidden;
+    background-color: #bc4749;
+    height: 50px;
+    text-align: center;
+    color: white;
+    line-height: auto;
+}

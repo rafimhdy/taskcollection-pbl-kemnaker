@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Assignment linking</title>
+</head>
+<body>
+<script>
+  let a = true;
+  let b = true;
+  let c = false;
+
+  document.write("a: " + a + ", b: " + b + ", c: " + c);
+  a &&= b; document.write("a after a&&=b : " + a + "<br>");
+  a &&= c; document.write("a after a&&=c : " + a + "<br>");
+  a ||= c; document.write("a after a||=c : " + a + "<br>");
+  a ||= b; document.write("a after a||=b : " + a);
+</script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+body {
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+  background-color: #f0f0f0;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  margin: 50px auto;
+  max-width: 600px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 8px 8px 24px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+/* Header */
+.satu {
+  background-color: #a7c957;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 15px;
+  height: 50px;
+}
+
+.satu h4 {
+  color: #386641;
+  margin: 0;
+}
+
+.satu ul {
+  display: flex;
+  gap: 15px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.satu a {
+  text-decoration: none;
+  color: #386641;
+  font-weight: bold;
+}
+
+/* About Section */
+.dua {
+  display: flex;
+  align-items: center;
+  background-color: #547f37;
+  padding: 15px;
+  gap: 15px;
+}
+
+.dua img {
+  height: 150px;
+  width: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.dua p {
+  margin: 0;
+  color: #f2e8cf;
+  line-height: 1.5;
+}
+
+/* Image Grid */
+.grid-foto {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.grid-foto div {
+  width: 100%;
+  aspect-ratio: 1/1;
+  overflow: hidden;
+}
+
+.grid-foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Bio Section */
+.tujuh {
+  background-color: #f2e8cf;
+  padding: 20px;
+  text-align: center;
+  color: #386641;
+  line-height: 1.6;
+}
+
+/* Footer */
+.delapan {
+  background-color: #bc4749;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  font-weight: bold;
+}

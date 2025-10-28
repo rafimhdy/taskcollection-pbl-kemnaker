@@ -1,0 +1,97 @@
+body {
+    margin: 0;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-color: #1b5240;
+}
+
+nav {
+    color: #1b5240;
+    background-color: #c8da96;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+nav td {
+    width: 100%;
+}
+
+nav img {
+    margin: 0 60px;
+    width:  6vh;
+    padding: 0px;
+}
+
+.logo-banner {
+    text-align: left;
+}
+
+.logo-banner p {
+    margin-top: 4px;
+}
+
+nav a {
+    font-variant: normal;
+    text-decoration: none;
+    color: #1b5240; 
+    line-height: 0px;
+}
+
+nav td p {
+    text-align: left;
+    line-height: 0px;
+    margin-left: 0;
+    color: #1b5240;  
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.header {
+    font-variant: small-caps;
+    color: #e2ecbb;
+    text-align: center;
+    margin: 0;
+    padding: 2px;
+    margin-bottom: 5px;
+    border-radius: 30px;
+}
+
+form {
+    padding: 20px;
+    border-radius: 20px;
+    color: #e2ecbb;
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin-bottom: 7px;
+}
+
+input {
+    border-radius: 10px;
+    border: none;
+    padding: 8px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+textarea {
+    resize: none;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.button, .reset {
+    min-width: 50px;
+    cursor: pointer;
+    margin: 15px;
+    background-color: #e2ecbb;
+    color: #1b5240;
+    border: none;
+    border-radius: 5px;
+    padding: 6px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.button:hover {
+    background-color: #c8da96;
+    transform: scale(1.05); 
+}

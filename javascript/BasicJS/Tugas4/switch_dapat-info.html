@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Info ASN</title>
+</head>
+<body>
+
+<script>
+    let nama = prompt("Masukan nama Anda: ");
+    let nip = prompt("Masukan NIP Anda: ");
+
+    let tanggalLahir = nip.slice(0, 8); //
+
+    let tahun = Number(tanggalLahir.slice(0, 4));
+    let bulan = Number(tanggalLahir.slice(4, 6)) - 1;
+    let tanggal = Number(tanggalLahir.slice(6, 8));
+
+    let tanggalLahirMuncul = new Date(tahun, bulan, tanggal);
+    
+    const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+    const format_tanggal = tanggalLahirMuncul.toLocaleDateString('id-ID', options);
+
+    let nomorASN = nip.slice(8, 14);
+    let noKelamin = nip.slice(14, 15);
+    let jenisKelamin;
+
+    switch (noKelamin) {
+        case "1":
+            jenisKelamin = "Laki-Laki";
+            break;
+        case "2":
+            jenisKelamin = "Perempuan";
+            break;
+        default:
+            jenisKelamin = "Tidak Diketahui";
+    }
+
+    let noUrut = nip.slice(15, 18);
+
+    document.write(
+        "Nama Anda: " + nama + "<br>" +
+        "Tanggal Lahir Anda: " + format_tanggal + "<br>" +
+        "Nomor ASN Anda: " + nomorASN + "<br>" +
+        "Jenis Kelamin Anda: " + jenisKelamin + "<br>" +
+        "Nomor Urut Anda: " + noUrut + "<br>"
+    );
+
+</script>
+
+</body>
+</html>
